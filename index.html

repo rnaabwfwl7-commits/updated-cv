@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>السيرة الذاتية - رنا أبو فول</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #111827;
+    color: #f1f5f9;
+    margin: 0;
+    line-height: 1.9;
+    padding: 20px;
+}
+
+.container {
+    max-width: 950px;
+    margin: 30px auto;
+    background: #1f2937;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.45);
+}
+
+header {
+    background: linear-gradient(135deg, #49376b, #087f70);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 12px;
+}
+
+header h1 {
+    margin: 10px 0;
+}
+
+figure {
+    text-align: center;
+    margin: 25px auto;
+}
+
+figure img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #22c55e;
+    box-shadow: 0 5px 20px rgba(34,197,94,0.35);
+}
+
+figcaption {
+    color: #4ade80;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+h2 {
+    color: #4ade80;
+    border-right: 5px solid #22c55e;
+    padding-right: 12px;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #a5b4fc;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+ul {
+    padding-right: 25px;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    display: inline-block;
+    background: #334155;
+    color: #86efac;
+    border: 1px solid #22c55e;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.tag:hover {
+    background: #166534;
+    color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #475569;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #087f70;
+    color: white;
+}
+
+td {
+    background: #293548;
+    color: #f1f5f9;
+}
+
+.contact {
+    background: #293548;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid #475569;
+}
+
+a {
+    color: #4ade80;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    background: linear-gradient(135deg, #49376b, #087f70);
+    color: white;
+    padding: 18px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 5px;
+    }
+
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    figure img {
+        width: 160px;
+        height: 160px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+    <h1>رنا عمر علي عبد العزيز أبو فول</h1>
+    <p>طالبة نظم معلومات إدارية وتجارية معاصرة</p>
+    <p>جامعة الأقصى - غزة</p>
+</header>
+
+<figure>
+    <img src="Rana.jpg" alt="الصورة الشخصية لرنا أبو فول">
+    <figcaption>رنا عمر أبو فول</figcaption>
+</figure>
+
+<section>
+<h2>الهدف المهني</h2>
+<p>
+أسعى إلى تطوير مهاراتي في مجال تكنولوجيا المعلومات
+وتصميم وإدارة المواقع الإلكترونية، واكتساب خبرات
+عملية تساعدني على بناء مستقبل مهني ناجح، وتوظيف
+المعرفة التقنية والإدارية في تطوير المشاريع الصغيرة
+والمساهمة في الابتكار وريادة الأعمال.
+</p>
+</section>
+
+<section>
+<h2>نبذة شخصية</h2>
+<p>
+أنا رنا، طالبة في جامعة الأقصى، تخصص نظم معلومات
+إدارية وتجارية معاصرة. أهتم بمجالات تكنولوجيا
+المعلومات والتصميم الجرافيكي وتصميم المواقع
+الإلكترونية وإدارة المشاريع الصغيرة.
+</p>
+<p>
+أمتلك شغفاً بالتعلم والتطوير المستمر، وأسعى إلى
+الجمع بين المهارات الإدارية والتقنية والإبداعية.
+كما أهتم بتحويل الأفكار إلى مشاريع عملية قابلة
+للتنفيذ، واكتساب خبرات تساعدني على تحقيق أهدافي المهنية.
+</p>
+</section>
+
+<section>
+<h2>المعلومات الشخصية</h2>
+<ul>
+<li><strong>الاسم:</strong> رنا عمر علي عبد العزيز أبو فول</li>
+<li><strong>الجامعة:</strong> جامعة الأقصى</li>
+<li><strong>التخصص:</strong> نظم معلومات إدارية وتجارية معاصرة</li>
+<li><strong>المجال المهني:</strong> تكنولوجيا المعلومات وإدارة الأعمال</li>
+<li><strong>مكان الإقامة:</strong> غزة، فلسطين</li>
+</ul>
+</section>
+
+<section>
+<h2>المهارات التقنية</h2>
+<div class="skills">
+<span class="tag">HTML</span>
+<span class="tag">Photoshop</span>
+<span class="tag">C#</span>
+<span class="tag">تصميم صفحات الويب</span>
+<span class="tag">التصميم الجرافيكي</span>
+<span class="tag">تنسيق المحتوى الرقمي</span>
+<span class="tag">تطبيقات التكنولوجيا</span>
+<span class="tag">تصميم المواقع الإلكترونية</span>
+</div>
+</section>
+
+<section>
+<h2>المهارات الإدارية والشخصية</h2>
+<div class="skills">
+<span class="tag">إدارة المشاريع الصغيرة</span>
+<span class="tag">التخطيط وتحديد الأهداف</span>
+<span class="tag">التواصل الفعال</span>
+<span class="tag">العمل الجماعي</span>
+<span class="tag">الإبداع والابتكار</span>
+<span class="tag">حل المشكلات</span>
+<span class="tag">اتخاذ القرارات</span>
+<span class="tag">إدارة الوقت</span>
+<span class="tag">تحمل المسؤولية</span>
+<span class="tag">التعلم والتكيف</span>
+</div>
+</section>
+
+<section>
+<h2>المؤهلات العلمية</h2>
+<table>
+<tr>
+<th>السنة</th>
+<th>المؤسسة التعليمية</th>
+<th>المؤهل العلمي</th>
+</tr>
+<tr>
+<td>2026</td>
+<td>جامعة الأقصى - غزة</td>
+<td>طالبة بكالوريوس نظم معلومات إدارية وتجارية معاصرة</td>
+</tr>
+<tr>
+<td>قبل الجامعة</td>
+<td>التعليم الثانوي</td>
+<td>الثانوية العامة</td>
+</tr>
+</table>
+</section>
+
+<section>
+<h2>الخبرات والأنشطة والمشاريع</h2>
+
+<h3>1. مشروع لمسة - 2026</h3>
+<p>
+العمل على تطوير فكرة مشروع ريادي صغير في مجال
+إعادة استخدام البلاستيك والكرتون، وتصميم منتجات
+يدوية مبتكرة وصديقة للبيئة، مع الاهتمام بالتخطيط
+والإدارة والتسويق وتطوير المنتجات.
+</p>
+
+<h3>2. المشاريع الأكاديمية - 2026</h3>
+<p>
+المشاركة في إعداد المشاريع والتكليفات الجامعية
+المتعلقة بنظم المعلومات وإدارة الأعمال والتكنولوجيا،
+وتطبيق المعارف النظرية في أنشطة ومهام عملية.
+</p>
+
+<h3>3. التصميم الجرافيكي - 2025</h3>
+<p>
+تنفيذ تصاميم جرافيكية باستخدام برنامج Photoshop،
+وتطوير المهارات الإبداعية في إعداد التصاميم
+والعناصر البصرية.
+</p>
+
+<h3>4. التعلم والتطوير التقني</h3>
+<p>
+العمل على تعلم أساسيات البرمجة وتصميم صفحات
+الويب باستخدام HTML، وتطوير المعرفة بالتقنيات الحديثة.
+</p>
+</section>
+
+<section>
+<h2>الاهتمامات المهنية</h2>
+<ul>
+<li>تصميم وتطوير المواقع الإلكترونية.</li>
+<li>التصميم الجرافيكي والإبداع الرقمي.</li>
+<li>ريادة الأعمال وإدارة المشاريع الصغيرة.</li>
+<li>التسويق الإلكتروني والعمل الحر.</li>
+<li>الابتكار وإعادة استخدام المواد والمحافظة على البيئة.</li>
+<li>تكنولوجيا المعلومات والتحول الرقمي.</li>
+</ul>
+</section>
+
+<section>
+<h2>معلومات التواصل</h2>
+<div class="contact">
+<p><strong>الاسم:</strong> رنا عمر علي عبد العزيز أبو فول</p>
+<p><strong>رقم الهاتف:</strong>
+<a href="tel:0599695216">0599695216</a></p>
+<p><strong>GitHub:</strong>
+<a href="https://github.com/rnaabwfwl7-commits" target="_blank">
+زيارة حسابي على GitHub
+</a>
+</p>
+</div>
+</section>
+
+<footer>
+<p>شكراً لزيارة سيرتي الذاتية</p>
+<p>رنا عمر علي عبد العزيز أبو فول © 2026</p>
+</footer>
+
+</div>
+</body>
+</html>
